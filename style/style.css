@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* header stret */
+.font-open-sans {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+header{
+    background-color:#FFF8F3 ;
+    padding: 50px;
+}
+div,h2{
+    font-size: 45px;
+    font-weight: 900px;
+}
+.blog{
+    color:#FD6E0A;
+}
+nav{
+    width: 71%;
+    max-width: 1150px;
+    /* border: 1px solid; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+}
+ .menu{
+  display: flex;
+  list-style-type: none; 
+  gap: 30px;
+  text-decoration: none;
+  align-items: center; 
+  align-items: center;
+
+}
+.menu a{
+    text-decoration: none;
+    font-size:20px ;
+    color:#474747;
+}
+.menu button{
+    font-size: 20px;
+    color: white;
+    background-color: orangered;
+    border: none;
+    padding:10px 20px ;
+    border-radius: 10px;
+
+}
